@@ -1,0 +1,1 @@
+springboot 提供了一个用于监控管理自身应用信息的模块，他就是spring-boot-starter-actuator。
